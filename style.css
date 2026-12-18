@@ -1,12 +1,13 @@
 :root {
-  --granat: #0b1f3a;
-  --granat-jasny: #1d3a63;
-  --niebieski: #3a6ea5;
+  --tlo: #0f1c30;
+  --tlo-karty: #17283f;
+  --tlo-jasniejsze: #1f3452;
+  --naglowek-1: #0a1424;
+  --naglowek-2: #162a47;
   --biel: #ffffff;
-  --tlo: #f3f6fa;
-  --linia: #dbe3ee;
-  --tekst: #1a2433;
-  --tekst-szary: #5b6b80;
+  --tekst: #dde6f2;
+  --tekst-przygaszony: #9fb2cb;
+  --linia: #2b4366;
 }
 
 * { box-sizing: border-box; }
@@ -21,16 +22,17 @@ body {
   background: var(--tlo);
 }
 
-a { color: var(--granat-jasny); font-weight: 600; }
-a:hover { color: var(--niebieski); }
-a:focus-visible { outline: 3px solid var(--niebieski); outline-offset: 3px; border-radius: 4px; }
+a { color: var(--biel); font-weight: 600; text-underline-offset: 3px; }
+a:hover { color: #b9d2f2; }
+a:focus-visible { outline: 3px solid var(--biel); outline-offset: 3px; border-radius: 4px; }
 
 /* Górna część */
 header {
   text-align: center;
   padding: 4rem 1.25rem 2.5rem;
   color: var(--biel);
-  background: linear-gradient(160deg, var(--granat) 0%, var(--granat-jasny) 100%);
+  background: linear-gradient(160deg, var(--naglowek-1) 0%, var(--naglowek-2) 100%);
+  border-bottom: 1px solid var(--linia);
 }
 header h1 {
   margin: 0;
@@ -43,7 +45,7 @@ header > p {
   padding: .35rem 1.1rem;
   font-size: 1rem;
   letter-spacing: .04em;
-  border: 1px solid rgba(255, 255, 255, .4);
+  border: 1px solid rgba(255, 255, 255, .55);
   border-radius: 999px;
 }
 
@@ -59,37 +61,37 @@ nav ul {
 nav a {
   display: block;
   padding: .45rem 1.1rem;
-  color: var(--granat);
+  color: var(--naglowek-1);
   background: var(--biel);
   border-radius: 999px;
   text-decoration: none;
   font-size: .95rem;
 }
-nav a:hover { background: #dce8f6; color: var(--granat); }
-nav a:focus-visible { outline-color: var(--biel); }
+nav a:hover { background: #cfe0f5; color: var(--naglowek-1); }
 
 /* Treść */
 main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 1rem; }
 
 section {
-  background: var(--biel);
+  background: var(--tlo-karty);
   border: 1px solid var(--linia);
   border-radius: 16px;
   padding: 1.5rem 1.75rem;
   margin: 0 0 1.5rem;
-  box-shadow: 0 6px 20px rgba(11, 31, 58, .06);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .2);
 }
 
 h2 {
+  display: inline-block;
   margin: 0 0 1rem;
   padding-bottom: .6rem;
   font-size: 1.4rem;
-  color: var(--granat);
-  border-bottom: 3px solid var(--granat);
-  display: inline-block;
+  color: var(--biel);
+  border-bottom: 3px solid var(--biel);
 }
 
 p { margin: 0 0 .9rem; }
+strong { color: var(--biel); }
 
 /* O mnie */
 dl {
@@ -98,31 +100,24 @@ dl {
   gap: .4rem 1.25rem;
   margin: 1.25rem 0 0;
   padding: 1rem 1.25rem;
-  background: var(--tlo);
+  background: var(--tlo-jasniejsze);
+  border: 1px solid var(--linia);
   border-radius: 12px;
 }
-dt { font-weight: 700; color: var(--granat); }
-dd { margin: 0; color: var(--tekst-szary); }
-
-/* Umiejętności */
-#umiem ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
-#umiem li {
-  padding: .7rem 1rem;
-  background: var(--tlo);
-  border-left: 4px solid var(--granat);
-  border-radius: 8px;
-}
+dt { font-weight: 700; color: var(--biel); }
+dd { margin: 0; color: var(--tekst-przygaszony); }
 
 /* Projekty */
 article {
   padding: 1rem 1.25rem;
   margin: 0 0 1rem;
+  background: var(--tlo-jasniejsze);
   border: 1px solid var(--linia);
-  border-top: 4px solid var(--granat);
+  border-top: 4px solid var(--biel);
   border-radius: 12px;
 }
 article:last-child { margin-bottom: 0; }
-article h3 { margin: 0 0 .4rem; color: var(--granat); }
+article h3 { margin: 0 0 .4rem; color: var(--biel); }
 article p:last-child { margin-bottom: 0; }
 
 address { font-style: normal; }
@@ -133,8 +128,9 @@ footer {
   margin-top: 2rem;
   padding: 1.5rem 1rem;
   text-align: center;
-  color: #c9d6e8;
-  background: var(--granat);
+  color: var(--tekst-przygaszony);
+  background: var(--naglowek-1);
+  border-top: 1px solid var(--linia);
 }
 footer p { margin: 0; }
 
