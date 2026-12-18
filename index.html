@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jan Kowalski – Front-end Developer | Wizytówka</title>
+  <meta name="description" content="Wizytówka online Jana Kowalskiego – studenta informatyki i początkującego front-end developera. Umiejętności, projekty i kontakt.">
+  <meta name="author" content="Jan Kowalski">
+  <meta name="theme-color" content="#1f4e79">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#glowna-tresc">Przejdź do treści</a>
+
+  <header class="site-header">
+    <p class="logo">JK<span aria-hidden="true">.</span></p>
+    <nav aria-label="Menu główne">
+      <ul>
+        <li><a href="#o-mnie">O mnie</a></li>
+        <li><a href="#umiejetnosci">Umiejętności</a></li>
+        <li><a href="#projekty">Projekty</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="glowna-tresc">
+
+    <!-- Sekcja startowa z danymi osoby (schema.org/Person) -->
+    <section class="hero" aria-labelledby="tytul-hero" itemscope itemtype="https://schema.org/Person">
+      <figure class="avatar">
+        <img src="https://placehold.co/240x240/1f4e79/ffffff?text=JK"
+             alt="Portret Jana Kowalskiego (zdjęcie zastępcze)"
+             width="240" height="240" itemprop="image">
+        <figcaption>Jan Kowalski</figcaption>
+      </figure>
+      <div class="hero-text">
+        <p class="eyebrow">Cześć, jestem</p>
+        <h1 id="tytul-hero" itemprop="name">Jan Kowalski</h1>
+        <p class="role" itemprop="jobTitle">Student informatyki &amp; Front-end Developer</p>
+        <p itemprop="description">Tworzę proste, szybkie i dostępne strony internetowe. Uczę się, buduję projekty i szukam praktyk w branży IT.</p>
+        <p>
+          <a class="btn" href="#kontakt">Napisz do mnie</a>
+          <a class="btn btn-secondary" href="https://github.com/3Seb4stian" rel="noopener" itemprop="sameAs">Mój GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="o-mnie" aria-labelledby="tytul-o-mnie">
+      <h2 id="tytul-o-mnie">O mnie</h2>
+      <article>
+        <p>Jestem studentem drugiego roku informatyki na <span itemprop="alumniOf">Politechnice Przykładowej</span>. Interesuję się tworzeniem stron WWW, dostępnością cyfrową i otwartym oprogramowaniem.</p>
+        <p>Poza programowaniem lubię fotografię, rower i planszówki.</p>
+      </article>
+      <aside aria-label="Szybkie fakty">
+        <dl>
+          <dt>Miasto</dt>
+          <dd>Warszawa, Polska</dd>
+          <dt>Języki</dt>
+          <dd>polski (ojczysty), angielski (B2)</dd>
+          <dt>Dostępność</dt>
+          <dd>praktyki / staż od <time datetime="2027-07">lipca 2027</time></dd>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="umiejetnosci" aria-labelledby="tytul-umiejetnosci">
+      <h2 id="tytul-umiejetnosci">Umiejętności</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsywność</li>
+        <li>Dostępność (WCAG)</li>
+      </ul>
+    </section>
+
+    <section id="projekty" aria-labelledby="tytul-projekty">
+      <h2 id="tytul-projekty">Wybrane projekty</h2>
+      <div class="cards">
+        <article>
+          <h3>Strona-wizytówka</h3>
+          <p>Ten projekt – semantyczny HTML5 i CSS bez frameworków, publikowany na GitHub Pages.</p>
+          <p><a href="https://github.com/3Seb4stian/Sebastian" rel="noopener">Zobacz repozytorium</a></p>
+        </article>
+        <article>
+          <h3>Lista zadań</h3>
+          <p>Prosta aplikacja To-Do w JavaScript z zapisem danych w localStorage.</p>
+          <p><a href="https://github.com/3Seb4stian/todo-app" rel="noopener">Zobacz repozytorium</a></p>
+        </article>
+        <article>
+          <h3>Portfolio fotograficzne</h3>
+          <p>Responsywna galeria zdjęć z użyciem CSS Grid.</p>
+          <p><a href="https://github.com/3Seb4stian/galeria" rel="noopener">Zobacz repozytorium</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontakt" aria-labelledby="tytul-kontakt">
+      <h2 id="tytul-kontakt">Kontakt</h2>
+      <address>
+        <p>E-mail: <a href="mailto:jan.kowalski@example.com" itemprop="email">jan.kowalski@example.com</a></p>
+        <p>Telefon: <a href="tel:+48123456789" itemprop="telephone">+48 123 456 789</a></p>
+        <p>GitHub: <a href="https://github.com/3Seb4stian" rel="noopener">github.com/3Seb4stian</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/twoj-profil" rel="noopener">linkedin.com/in/twoj-profil</a></p>
+      </address>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <time datetime="2026">2026</time> Jan Kowalski. Projekt zaliczeniowy – HTML5.</p>
+    <p><a href="#glowna-tresc">Wróć na górę ↑</a></p>
+  </footer>
+
+</body>
+</html>
